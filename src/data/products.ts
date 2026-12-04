@@ -198,7 +198,7 @@ export const products: Product[] = [
   {
     id: 11,
     name: "Box 1 | Para 2 a 4",
-    price: "$23.000",
+    price: "Consultar",
     description: [
       { ingredient: "Aceitunas" },
       { ingredient: "Bondiola" },
@@ -218,7 +218,7 @@ export const products: Product[] = [
   {
     id: 12,
     name: "Box 2 | Para 4 a 6",
-    price: "$35.000",
+    price: "Consultar",
     description: [
       { ingredient: "Aceitunas" },
       { ingredient: "Bondiola" },
@@ -240,7 +240,7 @@ export const products: Product[] = [
   {
     id: 13,
     name: "Plancha de Sandwiches de Miga Simples | Jamón Cocido",
-    price: "$4.200",
+    price: "Consultar",
     description: [
       { ingredient: "Jamón Cocido" },
       { ingredient: "Mayonesa" },
@@ -255,7 +255,7 @@ export const products: Product[] = [
   {
     id: 14,
     name: "Plancha de Sandwiches de Miga Triples | Jamón Cocido",
-    price: "$4.600",
+    price: "Consultar",
     description: [
       { ingredient: "Jamón Cocido" },
       { ingredient: "Mayonesa" },
@@ -270,7 +270,7 @@ export const products: Product[] = [
   {
     id: 15,
     name: "Plancha de Sandwiches de Miga Simples | Paleta",
-    price: "$3.800",
+    price: "Consultar",
     description: [
       { ingredient: "Mayonesa" },
       { ingredient: "Paleta" },
@@ -285,7 +285,7 @@ export const products: Product[] = [
   {
     id: 16,
     name: "Plancha de Sandwiches de Miga Triples | Paleta",
-    price: "$3.800",
+    price: "Consultar",
     description: [
       { ingredient: "Mayonesa" },
       { ingredient: "Paleta" },
@@ -300,7 +300,7 @@ export const products: Product[] = [
   {
     id: 17,
     name: "Plancha de Sandwiches de Miga Simples | Milán",
-    price: "$5.600",
+    price: "Consultar",
     description: [
       { ingredient: "Mayonesa" },
       { ingredient: "Milán" },
@@ -315,7 +315,7 @@ export const products: Product[] = [
   {
     id: 18,
     name: "Plancha de Sandwiches de Miga Triples | Milán",
-    price: "$6.000",
+    price: "Consultar",
     description: [
       { ingredient: "Mayonesa" },
       { ingredient: "Milán" },
@@ -330,7 +330,7 @@ export const products: Product[] = [
   {
     id: 19,
     name: "Torta Salada | Jamón Cocido",
-    price: "$26.000",
+    price: "Consultar",
     description: [
       { ingredient: "Jamón Cocido" },
       { ingredient: "Jamón Crudo" },
@@ -348,7 +348,7 @@ export const products: Product[] = [
   {
     id: 20,
     name: "Torta Salada | Paleta",
-    price: "$23.000",
+    price: "Consultar",
     description: [
       { ingredient: "Paleta" },
       { ingredient: "Jamón Crudo" },
@@ -366,7 +366,7 @@ export const products: Product[] = [
   {
     id: 21,
     name: "Torta Salada con Forma | Jamón Cocido",
-    price: "$28.000",
+    price: "Consultar",
     description: [
       { ingredient: "Jamón Cocido" },
       { ingredient: "Jamón Crudo" },
@@ -384,7 +384,7 @@ export const products: Product[] = [
   {
     id: 22,
     name: "Torta Salada con Forma | Paleta",
-    price: "$25.000",
+    price: "Consultar",
     description: [
       { ingredient: "Paleta" },
       { ingredient: "Jamón Crudo" },
